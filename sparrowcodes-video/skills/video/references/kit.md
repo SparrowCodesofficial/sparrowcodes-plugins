@@ -28,7 +28,11 @@ Placing a character:
 
 ## Backgrounds
 
-- `kind: image` is a still WebP: an `<img>` filling the frame with `object-fit: cover`.
+- Kit backgrounds are landscape images (about 16:9). In a vertical or square video they must still fill the whole
+  frame: `position:absolute; inset:0; width:100%; height:100%; object-fit:cover` and pick `object-position` so the
+  interesting part stays in view. Never size them by width alone or use `contain`: that leaves dark bands above and
+  below. Snapshot a frame and check the top and bottom edges are covered.
+- `kind: image` is a still WebP: an `<img>` filling the frame as above.
 - `kind: loop` is a silent MP4: a muted `<video>` filling the frame. Measure its length with `ffprobe` and chain
   copies if the scene is longer.
 - `dark: true` backgrounds need light text; check contrast with the HyperFrames check.

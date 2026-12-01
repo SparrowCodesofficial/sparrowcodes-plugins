@@ -50,6 +50,11 @@ fact you do not have, leave it out or ask.
    other Indian languages, `deepgram/flux` has native voices (for example `flux-anjali-hi`) and Indian-accent English
    (`flux-priya-en`, `flux-naveen-en`).
 2. Write the script in the brief's language, one short paragraph per scene, spoken style, no on-screen-only words.
+   Write for the ear: say web addresses, codes and odd spellings the way a person would ("micro-soft dot com, with a
+   zero instead of the o"), and show the exact spelling on screen instead. Listen-check: a scene whose voice line runs
+   far longer than planned usually means something was read out letter by letter.
+3a. Give each scene its own look: use a different kit background (or a designed full-frame ground) per scene unless
+   the story needs one place, and make the scene's visual the largest thing on screen, readable on a phone.
 3. One file per scene: `kit voice --model <model> --voice <id> --text-file scenes/01.txt --out assets/vo/01.mp3`.
 4. Measure each file with `ffprobe -v error -show_entries format=duration -of csv=p=0 <file>`. Each scene lasts its
    voice line plus about 0.4 s of air. The video's length comes from the voice, not the other way round.
