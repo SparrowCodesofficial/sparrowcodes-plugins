@@ -19,7 +19,7 @@ sparrowcodes plugin install sparrowcodes-video
 ## Claude Code
 
 ```
-/plugin marketplace add anantsparrow/sparrowcodes-plugins
+/plugin marketplace add sparrowcodesofficial/sparrowcodes-plugins
 /plugin install hyperframes@sparrowcodes
 /plugin install sparrowcodes-video@sparrowcodes
 ```

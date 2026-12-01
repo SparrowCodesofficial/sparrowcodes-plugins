@@ -12,7 +12,7 @@ sparrowcodes plugin install hyperframes
 sparrowcodes plugin install sparrowcodes-video
 ```
 
-The SparrowCodes marketplace is added automatically. Claude Code: `/plugin marketplace add anantsparrow/sparrowcodes-plugins`,
+The SparrowCodes marketplace is added automatically. Claude Code: `/plugin marketplace add sparrowcodesofficial/sparrowcodes-plugins`,
 then `/plugin install hyperframes@sparrowcodes` and `/plugin install sparrowcodes-video@sparrowcodes`.
 
 ## Requirements
