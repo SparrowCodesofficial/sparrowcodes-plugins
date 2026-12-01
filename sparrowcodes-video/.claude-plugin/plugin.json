@@ -1,0 +1,13 @@
+{
+  "name": "sparrowcodes-video",
+  "displayName": "SparrowCodes Video",
+  "version": "0.1.0",
+  "description": "Make videos with SparrowCodes characters, backgrounds, music, voices and word-timed captions, rendered with HyperFrames.",
+  "author": {
+    "name": "SparrowCodes",
+    "email": "info@sparrowhost.in",
+    "url": "https://sparrowcodes.com"
+  },
+  "homepage": "https://sparrowcodes.com",
+  "keywords": ["video", "hyperframes", "characters", "voiceover", "captions"]
+}

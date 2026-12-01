@@ -1,0 +1,63 @@
+{
+  "name": "sparrowcodes",
+  "owner": {
+    "name": "SparrowCodes",
+    "email": "info@sparrowhost.in",
+    "url": "https://sparrowcodes.com"
+  },
+  "description": "Official SparrowCodes plugins. Works in SparrowCodes and in Claude Code.",
+  "plugins": [
+    {
+      "name": "sparrowcodes-video",
+      "source": "./sparrowcodes-video",
+      "description": "Make videos with SparrowCodes characters, backgrounds, music, voices and word-timed captions, rendered with HyperFrames. The kit needs a paid SparrowCodes plan.",
+      "category": "design",
+      "tags": [
+        "video",
+        "hyperframes",
+        "characters",
+        "voiceover",
+        "captions"
+      ],
+      "homepage": "https://sparrowcodes.com",
+      "metadata": {
+        "sparrowcodes": {
+          "requiresPaidPlan": true,
+          "displayName": "SparrowCodes Video",
+          "worksWith": [
+            "SparrowCodes",
+            "Claude Code"
+          ]
+        }
+      }
+    },
+    {
+      "name": "hyperframes",
+      "source": {
+        "source": "github",
+        "repo": "heygen-com/hyperframes",
+        "ref": "v0.10.4",
+        "sha": "0ccc108ce30717ff36e1ec2ec925a71de3112bc2"
+      },
+      "description": "HyperFrames by HeyGen: write HTML, render video. Pinned to the released v0.10.4, which matches the HyperFrames CLI on npm. Needed by SparrowCodes Video.",
+      "category": "design",
+      "tags": [
+        "video",
+        "hyperframes",
+        "html"
+      ],
+      "homepage": "https://hyperframes.heygen.com",
+      "license": "Apache-2.0",
+      "metadata": {
+        "sparrowcodes": {
+          "displayName": "HyperFrames",
+          "publisher": "HeyGen",
+          "worksWith": [
+            "SparrowCodes",
+            "Claude Code"
+          ]
+        }
+      }
+    }
+  ]
+}
