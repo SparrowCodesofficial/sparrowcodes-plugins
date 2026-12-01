@@ -46,7 +46,9 @@ fact you do not have, leave it out or ask.
 ## 3. Voiceover
 
 1. `kit models` shows the speech models and their languages. `kit voices --model <model> --language <lang>` lists
-   voices. Pick a voice that fits the audience and language; use the same voice for the whole video.
+   voices. Pick a voice that fits the audience and language; use the same voice for the whole video. For Hindi and
+   other Indian languages, `deepgram/flux` has native voices (for example `flux-anjali-hi`) and Indian-accent English
+   (`flux-priya-en`, `flux-naveen-en`).
 2. Write the script in the brief's language, one short paragraph per scene, spoken style, no on-screen-only words.
 3. One file per scene: `kit voice --model <model> --voice <id> --text-file scenes/01.txt --out assets/vo/01.mp3`.
 4. Measure each file with `ffprobe -v error -show_entries format=duration -of csv=p=0 <file>`. Each scene lasts its
