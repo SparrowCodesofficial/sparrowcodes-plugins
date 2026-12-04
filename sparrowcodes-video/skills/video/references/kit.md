@@ -24,7 +24,11 @@ Placing a character:
 - Scale the clip so the character is about 55 to 75 percent of the frame height in vertical video. To stand on a
   floor line at `floorY` in the frame: with scale `k`, place the clip's top at `floorY - ground * k` and its left at
   `characterX - cx * k`. Keep the head inside the frame and away from captions.
-- Keep the same character, size and position within a scene; move only between scenes.
+- Frame the character like a camera would. Wide: the whole body at 55 to 65 percent of the frame height. Medium:
+  scale up about 1.6x so the frame cuts at the waist (the feet and floor line go off frame; that is fine). Cut
+  between wide and medium across scenes, and let a scene push in slowly on the character group (a transform on a
+  wrapper, never on the `<video>`).
+- Keep the same character and framing within one shot; change framing at cuts.
 
 ## Backgrounds
 
@@ -37,6 +41,9 @@ Placing a character:
   copies if the scene is longer.
 - `dark: true` backgrounds need light text; check contrast with the HyperFrames check.
 - `color` is the dominant colour, useful for picking text and caption colours that match.
+- A background is a plate, not a slide: give it a slow push-in or pan, crop to the part that matters, and darken or
+  blur it (`npx hyperframes media-treatment`) when text or an object sits over it. Don't hold the same background
+  untouched for a whole scene, and don't use it in two scenes in a row unless the story stays in that place.
 
 ## Music and sound effects
 

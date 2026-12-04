@@ -1,7 +1,7 @@
 {
   "name": "sparrowcodes-video",
   "displayName": "SparrowCodes Video",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Make videos with SparrowCodes characters, backgrounds, music, voices and word-timed captions, rendered with HyperFrames.",
   "author": {
     "name": "SparrowCodes",
